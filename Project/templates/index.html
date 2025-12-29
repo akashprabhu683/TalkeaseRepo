@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TalkEase Zyra - AI-Powered Website Solutions</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            200: '#bae6fd',
+                            300: '#7dd3fc',
+                            400: '#38bdf8',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                            800: '#075985',
+                            900: '#0c4a6e',
+                        },
+                        secondary: {
+                            50: '#f5f3ff',
+                            100: '#ede9fe',
+                            200: '#ddd6fe',
+                            300: '#c4b5fd',
+                            400: '#a78bfa',
+                            500: '#8b5cf6',
+                            600: '#7c3aed',
+                            700: '#6d28d9',
+                            800: '#5b21b6',
+                            900: '#4c1d95',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+</head>
+<body class="bg-gray-50">
+    <custom-navbar></custom-navbar>
+    <!-- Hero Section -->
+    <section id="home" class="relative bg-gradient-to-r from-primary-600 to-secondary-600 text-white py-20">
+<div class="container mx-auto px-6 md:px-12 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">Transform Your Business With <span class="text-secondary-200">AI-Powered</span> Websites</h1>
+            <p class="text-xl md:text-2xl mb-10 max-w-3xl mx-auto">Zyra helps entrepreneurs and small businesses establish their digital presence with smart, affordable website solutions.</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="chat.html" class="bg-secondary-500 hover:bg-secondary-600 px-8 py-4 rounded-lg font-semibold text-lg transition-all flex items-center justify-center gap-2">
+                    <i data-feather="message-square"></i> Chat with Zyra
+                </a>
+                <a href="#services" class="bg-white text-primary-600 hover:bg-gray-100 px-8 py-4 rounded-lg font-semibold text-lg transition-all">
+                    Explore Services
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Comparison Section -->
+    <section id="comparison" class="py-20 bg-white">
+        <div class="container mx-auto px-6 md:px-12">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Why ZyraBoost Outperforms The Competition</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">We deliver superior results compared to traditional website builders and agencies</p>
+            </div>
+
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="border-b border-gray-200">
+                            <th class="py-4 px-6 bg-gray-50 font-semibold text-gray-700">Features</th>
+                            <th class="py-4 px-6 bg-gray-50 font-semibold text-gray-700">ZyraBoost AI</th>
+                            <th class="py-4 px-6 bg-gray-50 font-semibold text-gray-700">Traditional Agencies</th>
+                            <th class="py-4 px-6 bg-gray-50 font-semibold text-gray-700">DIY Website Builders</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50">
+                            <td class="py-4 px-6 font-medium">Development Time</td>
+                            <td class="py-4 px-6">3-7 days ⚡</td>
+                            <td class="py-4 px-6">4-8 weeks</td>
+                            <td class="py-4 px-6">1-4 weeks</td>
+                        </tr>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50">
+                            <td class="py-4 px-6 font-medium">Cost</td>
+                            <td class="py-4 px-6">60% less 💰</td>
+                            <td class="py-4 px-6">Expensive</td>
+                            <td class="py-4 px-6">Low upfront but hidden costs</td>
+                        </tr>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50">
+                            <td class="py-4 px-6 font-medium">AI Assistance</td>
+                            <td class="py-4 px-6">24/7 Support 🤖</td>
+                            <td class="py-4 px-6">Limited</td>
+                            <td class="py-4 px-6">None</td>
+                        </tr>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50">
+                            <td class="py-4 px-6 font-medium">Performance</td>
+                            <td class="py-4 px-6">98% PageSpeed Score 🚀</td>
+                            <td class="py-4 px-6">70-85%</td>
+                            <td class="py-4 px-6">60-75%</td>
+                        </tr>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50">
+                            <td class="py-4 px-6 font-medium">Scalability</td>
+                            <td class="py-4 px-6">Enterprise-grade ⚡</td>
+                            <td class="py-4 px-6">Good</td>
+                            <td class="py-4 px-6">Limited</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-20 bg-gradient-to-r from-primary-500 to-secondary-500 text-white">
+        <div class="container mx-auto px-6 md:px-12">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-4xl md:text-5xl font-bold mb-2">500+</div>
+                    <div class="text-lg">Projects Delivered</div>
+                </div>
+                <div>
+                    <div class="text-4xl md:text-5xl font-bold mb-2">99.9%</div>
+                    <div class="text-lg">Uptime Guarantee</div>
+                </div>
+                <div>
+                    <div class="text-4xl md:text-5xl font-bold mb-2">24/7</div>
+                    <div class="text-lg">AI Support</div>
+                </div>
+                <div>
+                    <div class="text-4xl md:text-5xl font-bold mb-2">98%</div>
+                    <div class="text-lg">Client Satisfaction</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6 md:px-12">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Our Work Speaks For Itself</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Real websites we've built for businesses like yours</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transition-all hover:shadow-xl hover:-translate-y-2">
+                    <img src="http://static.photos/business/640x360/1" alt="E-commerce Website" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Fashion Boutique</h3>
+                        <p class="text-gray-600 mb-4">300% sales increase in first 3 months</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-primary-500">E-commerce</span>
+                            <span class="text-sm">98% PageSpeed</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transition-all hover:shadow-xl hover:-translate-y-2">
+                    <img src="http://static.photos/food/640x360/2" alt="Restaurant Website" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Fine Dining Restaurant</h3>
+                        <p class="text-gray-600 mb-4">Online bookings increased by 150%</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-primary-500">Booking System</span>
+                            <span class="text-sm">99% PageSpeed</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transition-all hover:shadow-xl hover:-translate-y-2">
+                    <img src="http://static.photos/technology/640x360/3" alt="Tech Startup Website" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">AI Startup</h3>
+                        <p class="text-gray-600 mb-4">Helped secure $2M in funding</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-primary-500">Corporate Website</span>
+                            <span class="text-sm">100% PageSpeed</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Assistant CTA -->
+    <section class="py-16 bg-white">
+<div class="container mx-auto px-6 md:px-12">
+            <div class="bg-gradient-to-r from-primary-100 to-secondary-100 rounded-2xl p-8 md:p-12 shadow-lg">
+                <div class="flex flex-col md:flex-row items-center">
+                    <div class="md:w-1/2 mb-8 md:mb-0">
+                        <h2 class="text-3xl font-bold text-gray-800 mb-4">Meet Zyra - Your 24/7 AI Business Assistant</h2>
+                        <p class="text-lg text-gray-600 mb-6">Zyra isn't just a chatbot. She's your virtual business consultant, website expert, and technical support specialist - always ready to help.</p>
+                        <a href="chat.html" class="inline-flex items-center px-6 py-3 bg-primary-500 hover:bg-primary-600 text-white rounded-lg font-medium transition-all">
+                            <i data-feather="message-square" class="mr-2"></i> Try Zyra Now
+                        </a>
+                    </div>
+                    <div class="md:w-1/2 flex justify-center">
+                        <div class="relative w-full max-w-md">
+                            <div class="absolute -top-6 -left-6 w-32 h-32 bg-primary-300 rounded-full opacity-20"></div>
+                            <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-secondary-300 rounded-full opacity-20"></div>
+                            <div class="relative bg-white p-6 rounded-xl shadow-xl border border-gray-100">
+                                <div class="flex items-center mb-4">
+                                    <div class="w-10 h-10 rounded-full bg-primary-100 flex items-center justify-center mr-3">
+                                        <i data-feather="user" class="text-primary-600"></i>
+                                    </div>
+                                    <div class="font-medium">Zyra AI</div>
+                                </div>
+                                <div class="bg-gray-50 p-4 rounded-lg mb-4">
+                                    <p class="text-gray-700">Hi there! I'm Zyra. How can I help your business today? Need a website? Marketing advice? Or technical support? I'm here 24/7!</p>
+                                </div>
+                                <div class="flex">
+                                    <input type="text" placeholder="Type your message..." class="flex-grow border border-gray-200 rounded-l-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-primary-500">
+                                    <button class="bg-primary-500 text-white px-4 py-2 rounded-r-lg hover:bg-primary-600 transition-all">
+                                        <i data-feather="send"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+<div class="container mx-auto px-6 md:px-12">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Website Solutions for Every Need</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">From simple landing pages to full e-commerce platforms, we build websites that help your business grow.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transition-all hover:shadow-xl hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-r from-primary-400 to-secondary-400 flex items-center justify-center">
+                        <i data-feather="globe" class="text-white w-16 h-16"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">Business Website</h3>
+                        <p class="text-gray-600 mb-6">Professional website to showcase your products and services. Perfect for local businesses and service providers.</p>
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-center">
+                                <i data-feather="check" class="text-primary-500 mr-2"></i>
+                                <span>Mobile-responsive design</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i data-feather="check" class="text-primary-500 mr-2"></i>
+                                <span>Contact forms & social integration</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i data-feather="check" class="text-primary-500 mr-2"></i>
+                                <span>Basic SEO setup</span>
+                            </li>
+                        </ul>
+                        <a href="#" class="text-primary-500 font-medium hover:text-primary-600 inline-flex items-center">
+                            Learn more <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transition-all hover:shadow-xl hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-r from-secondary-400 to-primary-400 flex items-center justify-center">
+                        <i data-feather="shopping-cart" class="text-white w-16 h-16"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">E-Commerce Store</h3>
+                        <p class="text-gray-600 mb-6">Complete online store with product management, secure payments, and inventory tracking.</p>
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-center">
+                                <i data-feather="check" class="text-primary-500 mr-2"></i>
+                                <span>Product catalog & categories</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i data-feather="check" class="text-primary-500 mr-2"></i>
+                                <span>Multiple payment gateways</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i data-feather="check" class="text-primary-500 mr-2"></i>
+                                <span>Order management system</span>
+                            </li>
+                        </ul>
+                        <a href="#" class="text-primary-500 font-medium hover:text-primary-600 inline-flex items-center">
+                            Learn more <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transition-all hover:shadow-xl hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-r from-primary-400 to-secondary-400 flex items-center justify-center">
+                        <i data-feather="award" class="text-white w-16 h-16"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">Startup Package</h3>
+                        <p class="text-gray-600 mb-6">Everything a new business needs: website, branding, and digital marketing setup.</p>
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-center">
+                                <i data-feather="check" class="text-primary-500 mr-2"></i>
+                                <span>Custom website + mobile version</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i data-feather="check" class="text-primary-500 mr-2"></i>
+                                <span>Logo & branding materials</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i data-feather="check" class="text-primary-500 mr-2"></i>
+                                <span>Social media integration</span>
+                            </li>
+                        </ul>
+                        <a href="#" class="text-primary-500 font-medium hover:text-primary-600 inline-flex items-center">
+                            Learn more <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Testimonials -->
+    <section id="testimonials" class="py-20 bg-white">
+<div class="container mx-auto px-6 md:px-12">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">What Our Clients Say</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Business owners who trusted TalkEase Zyra with their digital presence.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-gray-50 p-8 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-primary-100 flex items-center justify-center mr-4">
+                            <i data-feather="user" class="text-primary-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800">Rajesh Kumar</h4>
+                            <p class="text-gray-600">Grocery Store Owner</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">"Zyra helped me create an online ordering system for my store during the pandemic. Now I get 30% of my sales online!"</p>
+                    <div class="flex text-yellow-400">
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-gray-50 p-8 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-primary-100 flex items-center justify-center mr-4">
+                            <i data-feather="user" class="text-primary-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800">Priya Sharma</h4>
+                            <p class="text-gray-600">Fashion Boutique Owner</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">"The e-commerce website Zyra built for my boutique tripled my sales in 3 months. Their AI support is incredibly helpful!"</p>
+                    <div class="flex text-yellow-400">
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-gray-50 p-8 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-primary-100 flex items-center justify-center mr-4">
+                            <i data-feather="user" class="text-primary-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800">Amit Patel</h4>
+                            <p class="text-gray-600">Tech Startup Founder</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">"As a startup, we needed everything from scratch. TalkEase Zyra delivered a complete digital solution that helped us secure funding."</p>
+                    <div class="flex text-yellow-400">
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Support Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6 md:px-12">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0">
+                    <h2 class="text-3xl font-bold text-gray-800 mb-4">Enterprise-Grade Support</h2>
+                    <p class="text-lg text-gray-600 mb-6">Our AI-powered infrastructure ensures your website scales effortlessly with your business growth.</p>
+                    <ul class="space-y-3 mb-6">
+                        <li class="flex items-center">
+                            <i data-feather="check-circle" class="text-primary-500 mr-2"></i>
+                            <span>Automatic scaling for traffic spikes</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="check-circle" class="text-primary-500 mr-2"></i>
+                            <span>Global CDN for fast loading worldwide</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="check-circle" class="text-primary-500 mr-2"></i>
+                            <span>Daily backups and security monitoring</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="check-circle" class="text-primary-500 mr-2"></i>
+                            <span>Instant rollback to previous versions</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="http://static.photos/technology/640x360/4" alt="Scalable Infrastructure" class="rounded-xl shadow-lg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contact" class="py-20 bg-gradient-to-r from-primary-600 to-secondary-600 text-white">
+<div class="container mx-auto px-6 md:px-12 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Ready to Grow Your Business Online?</h2>
+            <p class="text-xl mb-10 max-w-2xl mx-auto">Whether you need a simple website or full digital transformation, Zyra and our team are here to help.</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="chat.html" class="bg-white text-primary-600 hover:bg-gray-100 px-8 py-4 rounded-lg font-semibold text-lg transition-all flex items-center justify-center gap-2">
+                    <i data-feather="message-square"></i> Chat with Zyra
+                </a>
+                <a href="tel:+1234567890" class="bg-secondary-500 hover:bg-secondary-600 px-8 py-4 rounded-lg font-semibold text-lg transition-all flex items-center justify-center gap-2">
+                    <i data-feather="phone"></i> Call Us Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <custom-footer></custom-footer>
+
+    <script>
+        feather.replace();
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
