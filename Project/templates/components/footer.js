@@ -121,15 +121,11 @@ class CustomFooter extends HTMLElement {
           justify-content: center;
           box-shadow: 0 12px 35px rgba(14,165,233,0.45);
           cursor: pointer;
+          font-size: 1.5rem;
+          font-weight: 600;
           opacity: 0;
           visibility: hidden;
           transition: all 0.3s;
-        }
-
-        .back-to-top svg {
-          width: 18px;
-          height: 18px;
-          fill: currentColor;
         }
 
         .back-to-top.visible {
@@ -153,31 +149,31 @@ class CustomFooter extends HTMLElement {
             </p>
 
             <div class="social-links">
-              <!-- Facebook -->
+              <!-- Facebook app logo -->
               <a href="#" class="social-link">
-                <svg viewBox="0 0 24 24">
-                  <path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.1v-2.9h3.3V9.4c0-3.3 2-5.1 5-5.1 1.4 0 2.8.2 2.8.2v3h-1.6c-1.6 0-2.1 1-2.1 2v2.4h3.6l-.6 2.9h-3v7A10 10 0 0 0 22 12z"/>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M22.675 0h-21.35C.597 0 0 .597 0 1.326v21.348C0 23.403.597 24 1.326 24h11.495v-9.294H9.691V11.01h3.13V8.309c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.796.715-1.796 1.763v2.31h3.587l-.467 3.696h-3.12V24h6.116C23.403 24 24 23.403 24 22.674V1.326C24 .597 23.403 0 22.675 0z"/>
                 </svg>
               </a>
 
-              <!-- Twitter / X -->
+              <!-- X (Twitter) app logo -->
               <a href="#" class="social-link">
-                <svg viewBox="0 0 24 24">
-                  <path d="M18.2 2H21l-6.4 7.3L22 22h-6.6l-5.1-6.7L4.7 22H2l6.9-7.9L2 2h6.7l4.6 6.1L18.2 2z"/>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M18.244 2H21.5l-7.18 8.205L22.5 22h-6.47l-5.065-6.63L4.86 22H1.5l7.69-8.79L1.5 2h6.6l4.58 6.01L18.244 2z"/>
                 </svg>
               </a>
 
-              <!-- Instagram -->
+              <!-- Instagram app logo -->
               <a href="#" class="social-link">
-                <svg viewBox="0 0 24 24">
-                  <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5.8A4.2 4.2 0 1 0 16.2 12 4.2 4.2 0 0 0 12 7.8z"/>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5.75-.88a1.13 1.13 0 1 1 0 2.26 1.13 1.13 0 0 1 0-2.26z"/>
                 </svg>
               </a>
 
-              <!-- LinkedIn -->
+              <!-- LinkedIn app logo -->
               <a href="#" class="social-link">
-                <svg viewBox="0 0 24 24">
-                  <path d="M4.98 3.5A2.48 2.48 0 1 0 5 8.46 2.48 2.48 0 0 0 4.98 3.5zM3 9h4v12H3zM9 9h3.8v1.6h.1c.5-.9 1.8-1.8 3.7-1.8 4 0 4.7 2.6 4.7 6V21h-4v-5.3c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9V21H9z"/>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M22.23 0H1.77C.79 0 0 .774 0 1.727v20.545C0 23.227.79 24 1.77 24h20.46c.98 0 1.77-.773 1.77-1.728V1.727C24 .774 23.21 0 22.23 0zM7.09 20.452H3.56V9h3.53v11.452zM5.325 7.433c-1.13 0-2.045-.92-2.045-2.053 0-1.133.915-2.053 2.045-2.053 1.13 0 2.045.92 2.045 2.053 0 1.133-.915 2.053-2.045 2.053zM20.452 20.452h-3.53v-5.569c0-1.328-.027-3.037-1.852-3.037-1.852 0-2.135 1.445-2.135 2.94v5.666h-3.53V9h3.39v1.561h.047c.472-.896 1.623-1.84 3.34-1.84 3.57 0 4.23 2.35 4.23 5.407v6.324z"/>
                 </svg>
               </a>
             </div>
@@ -221,11 +217,8 @@ class CustomFooter extends HTMLElement {
         </div>
       </div>
 
-      <button id="backToTop" class="back-to-top">
-        <svg viewBox="0 0 24 24">
-          <path d="M12 5l7 7h-4v7h-6v-7H5z"/>
-        </svg>
-      </button>
+      <!-- Keyboard-style arrow -->
+      <button id="backToTop" class="back-to-top">↑</button>
     `;
 
     const btn = this.shadowRoot.getElementById("backToTop");
